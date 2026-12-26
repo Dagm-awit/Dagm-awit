@@ -60,11 +60,7 @@ I want to document not only what I build but also:
 - The concepts I learn along the way.
 - The things I'd improve if I built the project again.
 
-Because progress isn't always about writing more code. Sometimes it's about understanding why the code works.
-
-## 🌱 A Little More About My Journey
-
-I'm here to learn, build, experiment, collaborate, and grow.
+Because progress isn't always about writing more code. Sometimes it's about understanding why the code works.I'm here to learn, build, experiment, collaborate, and grow.
 
 I don't have everything figured out but that's part of the excitement.
 
