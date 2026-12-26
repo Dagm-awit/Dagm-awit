@@ -34,10 +34,14 @@ I'm continuously learning and expanding my toolkit, one project at a time.
 This GitHub is a collection of my learning and building journey. You'll find:
 
 - **Personal Projects:** Ideas I've turned into working applications.
-  [Random Spin Wheel](https://github.com/Dagm-awit/Random-Spin)
+
+
+  [Random Spin Wheel](https://github.com/Dagm-awit/Random-Spin),
 
 - **Academic Projects:** Coursework and semester projects from my Software Engineering studies.
-[Rental Managmnet System](https://github.com/edenalemayheu/cpp-rental-house-system)
+
+[Rental Managmnet System](https://github.com/edenalemayheu/cpp-rental-house-system),
+
 
 [Railway system](https://github.com/Aash77-b/Railway-Management-System-Internet-Programming-)
 
